@@ -1,21 +1,21 @@
 <template>
   <div class="game-screen">
     <div v-if="activeScreen === 1" class="screen screen-1">
-      <h2 class="text-6xl font-bold text-blue-600">1</h2>
-      <p class="text-xl mt-4">Pantalla 1</p>
+      <CameraScreen />
     </div>
     <div v-else-if="activeScreen === 2" class="screen screen-2">
       <AlbumScreen />
     </div>
     <div v-else-if="activeScreen === 3" class="screen screen-3">
-      <h2 class="text-6xl font-bold text-purple-600">3</h2>
-      <p class="text-xl mt-4">Pantalla 3</p>
+      <ShelfScreen />
     </div>
   </div>
 </template>
 
 <script setup lang="ts">
 import AlbumScreen from '@/components/main/AlbumScreen.vue'
+import CameraScreen from '@/components/main/CameraScreen.vue'
+import ShelfScreen from '@/components/main/ShelfScreen.vue'
 
 defineProps<{
   activeScreen: number
@@ -24,8 +24,8 @@ defineProps<{
 
 <style scoped>
 .game-screen {
-  width: 600px;
-  height: 400px;
+  width: 800px;
+  height: 550px;
   background-color: #ffffff;
   border-radius: 12px;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -44,7 +44,8 @@ defineProps<{
 }
 
 .screen-1 {
-  background-color: #eff6ff;
+  background-color: transparent;
+  padding: 0;
 }
 
 .screen-2 {

@@ -3,7 +3,7 @@
     class="main-container w-screen h-screen flex flex-col items-center justify-center bg-gray-100"
   >
     <GameScreen :activeScreen="activeScreen" />
-    <div class="button-container flex gap-4 mt-4">
+    <div class="button-container flex gap-4">
       <button
         class="button-action p-2 bg-blue-500 rounded-full w-12 h-12 text-white font-bold hover:bg-blue-600 transition"
         :class="{ 'ring-4 ring-blue-300': activeScreen === 1 }"
